@@ -1,0 +1,15 @@
+# Data (not tracked — see data/README.md for how to obtain it)
+data/*.csv
+
+# R session / history
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Generated figures (regenerate via main.R)
+figures/*.png
+
+# OS cruft
+.DS_Store
+Thumbs.db
