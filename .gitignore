@@ -7,8 +7,8 @@ data/*.csv
 .Rproj.user/
 *.Rproj
 
-# Generated figures (regenerate via main.R)
-figures/*.png
+# Note: figures/*.png are committed on purpose — the README embeds them,
+# and regenerating them requires the private data/ CSVs described above.
 
 # OS cruft
 .DS_Store
